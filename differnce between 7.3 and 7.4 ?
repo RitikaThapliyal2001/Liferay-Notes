@@ -1,0 +1,7 @@
+What is the difference between Liferay 7.3 and 7.4?
+Liferay DXP 7.3 and 7.4 both support core development technologies like MVC Portlets, Service Builder, OSGi, REST Builder, and Headless APIs.
+However, Liferay 7.4 introduced several important improvements, especially in low-code development, content management, and extensibility.
+One of the major additions in 7.4 is Liferay Objects, which allows us to create custom data entities directly from the Liferay UI without writing the complete Service Builder implementation.
+Another important addition is Client Extensions, which allows us to extend Liferay functionality using external applications and technologies.
+Liferay 7.4 also provides improvements in Fragments, Collections, Display Page Templates, and the overall page-building experience.
+So, the main difference is that 7.4 provides more flexibility, low-code capabilities, and modern extension mechanisms, while retaining the traditional development approaches available in 7.3.
