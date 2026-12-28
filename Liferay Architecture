@@ -1,3 +1,26 @@
-Liferay is an enterprise-level Digital Experience Platform (DXP) built on Java and based on a modular architecture using OSGi.
-Liferay follows a layered architecture where different components work together to provide portal 
-functionality, content management, user management, customization, and integration with external systems.
+Liferay DXP follows a modular and layered architecture that makes the platform flexible, scalable, and maintainable.
+
+The architecture mainly consists of three major components: **Core, Services, and UI.**
+
+1. Core:
+Core is the foundation of the Liferay platform.
+It provides the runtime environment and manages different frameworks and modules.
+Liferay uses the OSGi framework to manage modules, dependencies, and their lifecycle independently.
+
+2. Services:
+The Services layer handles business logic and data-related operations.
+Liferay provides built-in services, and we can also create custom services using Service Builder. 
+Additionally, Liferay supports REST Builder and Objects to develop APIs and manage business data.
+
+**3. UI:**
+The UI layer handles user interactions and presentation. 
+It includes pages, portlets, widgets, themes, and other frontend components.
+We can develop custom applications using MVC Portlets and other supported technologies.
+
+**For example**, 
+if we develop an Employee Management application, t
+he employee interacts with the application through the UI, 
+the Services layer processes the business logic and manages data operations, 
+and the Core provides the underlying runtime environment and manages the modules.
+
+So, these three components work together to provide a complete enterprise application platform.
