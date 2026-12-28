@@ -1,0 +1,3 @@
+Liferay is an enterprise-level Digital Experience Platform (DXP) built on Java and based on a modular architecture using OSGi.
+Liferay follows a layered architecture where different components work together to provide portal 
+functionality, content management, user management, customization, and integration with external systems.
